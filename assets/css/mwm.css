@@ -3371,6 +3371,7 @@ a.mwm-pw-row__title:hover {
 	gap: 12px;
 }
 .mwm-quiz__figure img {
+	width: 100%;
 	max-width: 100%;
 	height: auto;
 	display: block;

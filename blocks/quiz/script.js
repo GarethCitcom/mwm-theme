@@ -22,7 +22,7 @@
 			'<div class="mwm-bar mwm-bar--12"><div class="mwm-bar__fill" style="width:' + ((S.qi + (answered ? 1 : 0)) / N * 100) + '%"></div></div>' +
 			'<div class="mwm-quiz__card"><p class="mwm-quiz__q">' + esc(q.q) + '</p>';
 		if (q.type === 'choice-image') {
-			html += '<figure class="mwm-quiz__figure">' + (q.imageUrl ? '<img src="' + esc(q.imageUrl) + '" alt="' + esc(q.imageAlt || q.image || '') + '" width="240">' : '<p class="mwm-quiz__figure-desc">' + esc(q.image) + '</p>') + '</figure>';
+			html += '<figure class="mwm-quiz__figure">' + (q.imageUrl ? '<img src="' + esc(q.imageUrl) + '" alt="' + esc(q.imageAlt || q.image || '') + '">' : '<p class="mwm-quiz__figure-desc">' + esc(q.image) + '</p>') + '</figure>';
 		}
 		var correctThis;
 		if (!isOrder) {
