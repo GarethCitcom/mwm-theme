@@ -3375,12 +3375,6 @@ a.mwm-pw-row__title:hover {
 	height: auto;
 	display: block;
 }
-.mwm-quiz__figure figcaption {
-	font-size: 14px;
-	line-height: 1.5;
-	color: var(--muted);
-	text-align: center;
-}
 .mwm-quiz__figure-desc {
 	font-size: 14px;
 	line-height: 1.5;
